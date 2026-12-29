@@ -1,0 +1,5 @@
+﻿- Local-first repo setup with git init and remote origin
+- Branching and upstream tracking with -u
+- Separating developer PRs from DevOps merges
+- Ignoring secrets and logs via .gitignore
+- Branch rename hygiene with git branch -M
