@@ -1,1 +1,1 @@
-﻿Edited directly on main branch.
+﻿Edited on feature/conflict-test branch.
